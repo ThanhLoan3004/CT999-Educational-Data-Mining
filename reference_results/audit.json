@@ -1,0 +1,957 @@
+{
+  "version": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0"
+  },
+  "total": {
+    "rows": 1503,
+    "cols": 24,
+    "missing": 0,
+    "duplicates": 0,
+    "bad_score": 0,
+    "bad_attendance": 0,
+    "bad_submissions": 0,
+    "gap_inconsistent": 0
+  },
+  "grades": {
+    "K10": {
+      "n": 507,
+      "labels": {
+        "Nhan_Dat_ChuaDat": {
+          "Dat": 493,
+          "ChuaDat": 14
+        },
+        "Nhan_Tot_Nghiep": {
+          "Dau": 493,
+          "Hong": 14
+        },
+        "Nhan_Doi_Mon": {
+          "GiuNguyen": 498,
+          "DoiMon": 9
+        },
+        "KQ_HocTap": {
+          "Đạt": 249,
+          "Khá": 153,
+          "Tốt": 91,
+          "Chưa Đạt": 14
+        },
+        "RL": {
+          "Tot": 366,
+          "Kha": 124,
+          "Dat": 15,
+          "ChuaDat": 2
+        },
+        "Nhan_KetHop": {
+          "Dat": 493,
+          "ChuaDat": 14
+        }
+      },
+      "mismatch_ht": 0,
+      "mismatch_rl": 2,
+      "summary": {
+        "Diem_TB_HK1": {
+          "mean": 6.93491124260355,
+          "std": 1.1155140885842167,
+          "min": 2.9,
+          "max": 9.6,
+          "median": 6.8
+        },
+        "Diem_KiemTra_DauVao": {
+          "mean": 6.861735700197238,
+          "std": 1.1860000804709616,
+          "min": 2.3,
+          "max": 9.4,
+          "median": 6.7
+        },
+        "TyLe_ChuyenCan": {
+          "mean": 98.04911242603549,
+          "std": 2.3374621810437306,
+          "min": 72.4,
+          "max": 100.0,
+          "median": 98.6
+        },
+        "So_Lan_Nop_Bai": {
+          "mean": 12.81854043392505,
+          "std": 3.7462249034877853,
+          "min": 1.0,
+          "max": 20.0,
+          "median": 13.0
+        },
+        "Diem_ThiThu_Toan": {
+          "mean": 5.829191321499014,
+          "std": 1.6524314151881825,
+          "min": 2.5,
+          "max": 9.4,
+          "median": 5.8
+        },
+        "Diem_ThiThu_Van": {
+          "mean": 5.647534516765286,
+          "std": 1.0849895886150598,
+          "min": 3.0,
+          "max": 8.4,
+          "median": 5.6
+        }
+      }
+    },
+    "K11": {
+      "n": 509,
+      "labels": {
+        "Nhan_Dat_ChuaDat": {
+          "Dat": 493,
+          "ChuaDat": 16
+        },
+        "Nhan_Tot_Nghiep": {
+          "Dau": 493,
+          "Hong": 16
+        },
+        "Nhan_Doi_Mon": {
+          "GiuNguyen": 506,
+          "DoiMon": 3
+        },
+        "KQ_HocTap": {
+          "Khá": 185,
+          "Đạt": 185,
+          "Tốt": 123,
+          "Chưa Đạt": 16
+        },
+        "RL": {
+          "Tot": 377,
+          "Kha": 124,
+          "Dat": 8
+        },
+        "Nhan_KetHop": {
+          "Dat": 493,
+          "ChuaDat": 16
+        }
+      },
+      "mismatch_ht": 0,
+      "mismatch_rl": 8,
+      "summary": {
+        "Diem_TB_HK1": {
+          "mean": 7.176817288801572,
+          "std": 1.0811433544037419,
+          "min": 3.6,
+          "max": 9.6,
+          "median": 7.2
+        },
+        "Diem_KiemTra_DauVao": {
+          "mean": 7.088408644400785,
+          "std": 1.1655839087895234,
+          "min": 3.1,
+          "max": 9.6,
+          "median": 7.1
+        },
+        "TyLe_ChuyenCan": {
+          "mean": 97.7015717092338,
+          "std": 3.824681228709826,
+          "min": 69.6,
+          "max": 100.0,
+          "median": 98.6
+        },
+        "So_Lan_Nop_Bai": {
+          "mean": 13.548133595284872,
+          "std": 3.709444937709238,
+          "min": 2.0,
+          "max": 20.0,
+          "median": 14.0
+        },
+        "Diem_ThiThu_Toan": {
+          "mean": 5.792730844793713,
+          "std": 1.549728896869004,
+          "min": 2.5,
+          "max": 9.0,
+          "median": 5.8
+        },
+        "Diem_ThiThu_Van": {
+          "mean": 5.726522593320236,
+          "std": 0.9957507603573881,
+          "min": 3.0,
+          "max": 8.6,
+          "median": 5.7
+        }
+      }
+    },
+    "K12": {
+      "n": 487,
+      "labels": {
+        "Nhan_Dat_ChuaDat": {
+          "Dat": 487
+        },
+        "Nhan_Tot_Nghiep": {
+          "Dau": 471,
+          "Hong": 16
+        },
+        "Nhan_Doi_Mon": {
+          "GiuNguyen": 457,
+          "DoiMon": 30
+        },
+        "KQ_HocTap": {
+          "Khá": 243,
+          "Tốt": 226,
+          "Đạt": 18
+        },
+        "RL": {
+          "Tot": 435,
+          "Kha": 51,
+          "Dat": 1
+        },
+        "Nhan_KetHop": {
+          "Dat": 487
+        }
+      },
+      "mismatch_ht": 0,
+      "mismatch_rl": 12,
+      "summary": {
+        "Diem_TB_HK1": {
+          "mean": 8.012731006160164,
+          "std": 0.8743028589806995,
+          "min": 4.2,
+          "max": 9.6,
+          "median": 8.1
+        },
+        "Diem_KiemTra_DauVao": {
+          "mean": 7.930595482546201,
+          "std": 0.9559367535405645,
+          "min": 3.8,
+          "max": 9.6,
+          "median": 8.1
+        },
+        "TyLe_ChuyenCan": {
+          "mean": 98.10492813141686,
+          "std": 3.673239947639042,
+          "min": 72.2,
+          "max": 100.0,
+          "median": 98.8
+        },
+        "So_Lan_Nop_Bai": {
+          "mean": 15.519507186858316,
+          "std": 2.8901580836357432,
+          "min": 4.0,
+          "max": 20.0,
+          "median": 16.0
+        },
+        "Diem_ThiThu_Toan": {
+          "mean": 6.932032854209447,
+          "std": 1.2011999208904347,
+          "min": 2.8,
+          "max": 9.4,
+          "median": 7.0
+        },
+        "Diem_ThiThu_Van": {
+          "mean": 6.745379876796714,
+          "std": 0.9352571714752417,
+          "min": 3.2,
+          "max": 9.1,
+          "median": 6.8
+        }
+      }
+    }
+  },
+  "source_checks": [
+    [
+      "K10",
+      "HK1_DauVao",
+      507,
+      0,
+      0
+    ],
+    [
+      "K10",
+      "LMS",
+      507,
+      0,
+      0
+    ],
+    [
+      "K10",
+      "ThiThu",
+      507,
+      0,
+      0
+    ],
+    [
+      "K11",
+      "HK1_DauVao",
+      509,
+      0,
+      0
+    ],
+    [
+      "K11",
+      "LMS",
+      509,
+      0,
+      0
+    ],
+    [
+      "K11",
+      "ThiThu",
+      509,
+      0,
+      0
+    ],
+    [
+      "K12",
+      "HK1_DauVao",
+      487,
+      0,
+      0
+    ],
+    [
+      "K12",
+      "LMS",
+      487,
+      0,
+      0
+    ],
+    [
+      "K12",
+      "ThiThu",
+      487,
+      0,
+      0
+    ]
+  ],
+  "changed_labels": 13,
+  "course": {
+    "n": 4041,
+    "ids": 487,
+    "subjects": [
+      "CNTT",
+      "Công nghệ nông nghiệp",
+      "Giáo dục KTPL",
+      "Hóa học",
+      "Lịch sử",
+      "Ngoại ngữ (N1)",
+      "Ngữ văn",
+      "Sinh học",
+      "Tin học",
+      "Toán",
+      "Vật lí",
+      "Địa lí"
+    ],
+    "duplicate_keys": 0,
+    "missing": {
+      "Ma_HS": 0,
+      "Lop": 0,
+      "Mon_Hoc": 0,
+      "HK1_L10": 193,
+      "HK1_L11": 145,
+      "HK1_L12": 145,
+      "CN_L12": 145,
+      "NangLuc": 0,
+      "DuDieuKien_TheoBangDiem": 0,
+      "Chon_BanDau": 0,
+      "Chon_Cuoi": 0,
+      "Diem_ThiThu_KichBan": 1119,
+      "Nguon_Diem_ThiThu": 1119
+    },
+    "missing_hk10_entire": 6,
+    "possible": 2922,
+    "initial_count_bad": 0,
+    "final_count_bad": 0,
+    "non_eligible_choice": 0,
+    "low_initial": 48,
+    "low_final": 7,
+    "course_coverage": [
+      {
+        "Mon_Hoc": "CNTT",
+        "rows": 145,
+        "hk12": 0,
+        "cn12": 0,
+        "eligible": 0
+      },
+      {
+        "Mon_Hoc": "Công nghệ nông nghiệp",
+        "rows": 145,
+        "hk12": 145,
+        "cn12": 145,
+        "eligible": 145
+      },
+      {
+        "Mon_Hoc": "Giáo dục KTPL",
+        "rows": 308,
+        "hk12": 308,
+        "cn12": 308,
+        "eligible": 308
+      },
+      {
+        "Mon_Hoc": "Hóa học",
+        "rows": 256,
+        "hk12": 256,
+        "cn12": 256,
+        "eligible": 256
+      },
+      {
+        "Mon_Hoc": "Lịch sử",
+        "rows": 487,
+        "hk12": 487,
+        "cn12": 487,
+        "eligible": 487
+      },
+      {
+        "Mon_Hoc": "Ngoại ngữ (N1)",
+        "rows": 487,
+        "hk12": 487,
+        "cn12": 487,
+        "eligible": 487
+      },
+      {
+        "Mon_Hoc": "Ngữ văn",
+        "rows": 487,
+        "hk12": 487,
+        "cn12": 487,
+        "eligible": 0
+      },
+      {
+        "Mon_Hoc": "Sinh học",
+        "rows": 324,
+        "hk12": 324,
+        "cn12": 324,
+        "eligible": 324
+      },
+      {
+        "Mon_Hoc": "Tin học",
+        "rows": 264,
+        "hk12": 264,
+        "cn12": 264,
+        "eligible": 264
+      },
+      {
+        "Mon_Hoc": "Toán",
+        "rows": 487,
+        "hk12": 487,
+        "cn12": 487,
+        "eligible": 0
+      },
+      {
+        "Mon_Hoc": "Vật lí",
+        "rows": 265,
+        "hk12": 265,
+        "cn12": 265,
+        "eligible": 265
+      },
+      {
+        "Mon_Hoc": "Địa lí",
+        "rows": 386,
+        "hk12": 386,
+        "cn12": 386,
+        "eligible": 386
+      }
+    ]
+  },
+  "history": {
+    "rows": 487,
+    "log_rows": 517,
+    "changes": 30,
+    "mismatch": 0,
+    "missing_change_date": 0,
+    "same_mons": 0,
+    "label_cross": {
+      "DoiMon": {
+        "Dau": 29,
+        "Hong": 1
+      },
+      "GiuNguyen": {
+        "Dau": 442,
+        "Hong": 15
+      }
+    },
+    "teacher_cross": {
+      "DoiMon": {
+        "GiuNguyen": 0,
+        "KhuyenNghi_Doi": 30
+      },
+      "GiuNguyen": {
+        "GiuNguyen": 455,
+        "KhuyenNghi_Doi": 2
+      }
+    },
+    "survey_time": {
+      "Sau_ThiThu1": 220,
+      "Cuoi_HK1": 169,
+      "Dau_Nam": 98
+    }
+  },
+  "models": {
+    "BT1_K10K11": {
+      "n": 1016,
+      "positive": 30,
+      "target": "Nhan_Dat_ChuaDat",
+      "positive_label": "ChuaDat",
+      "features": [
+        "Diem_TB_HK1",
+        "RL"
+      ],
+      "fold_positive": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "results": {
+        "baseline": {
+          "tn": 986,
+          "fp": 0,
+          "fn": 30,
+          "tp": 0,
+          "accuracy": 0.9704724409448819,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "ap": 0.02952755905511811
+        },
+        "tree": {
+          "tn": 983,
+          "fp": 3,
+          "fn": 4,
+          "tp": 26,
+          "accuracy": 0.9931102362204725,
+          "precision": 0.896551724137931,
+          "recall": 0.8666666666666667,
+          "f1": 0.8813559322033898,
+          "balanced_accuracy": 0.9318120351588912,
+          "ap": 0.9322405030785141
+        },
+        "weighted": {
+          "tn": 979,
+          "fp": 7,
+          "fn": 1,
+          "tp": 29,
+          "accuracy": 0.9921259842519685,
+          "precision": 0.8055555555555556,
+          "recall": 0.9666666666666667,
+          "f1": 0.8787878787878788,
+          "balanced_accuracy": 0.9797836375929683,
+          "ap": 0.9265166593759113
+        }
+      },
+      "rules": "|--- Diem_TB_HK1 <= 5.45\n|   |--- Diem_TB_HK1 <= 5.15\n|   |   |--- Diem_TB_HK1 <= 4.85\n|   |   |   |--- class: 1\n|   |   |--- Diem_TB_HK1 >  4.85\n|   |   |   |--- class: 1\n|   |--- Diem_TB_HK1 >  5.15\n|   |   |--- RL_Kha <= 0.50\n|   |   |   |--- class: 1\n|   |   |--- RL_Kha >  0.50\n|   |   |   |--- class: 0\n|--- Diem_TB_HK1 >  5.45\n|   |--- class: 0\n",
+      "importance": {
+        "Diem_TB_HK1": 0.963408754767477,
+        "RL_Kha": 0.03659124523252297
+      }
+    },
+    "BT1_K10": {
+      "n": 507,
+      "positive": 14,
+      "target": "Nhan_Dat_ChuaDat",
+      "positive_label": "ChuaDat",
+      "features": [
+        "Diem_TB_HK1",
+        "RL"
+      ],
+      "fold_positive": [
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "results": {
+        "baseline": {
+          "tn": 493,
+          "fp": 0,
+          "fn": 14,
+          "tp": 0,
+          "accuracy": 0.9723865877712031,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "ap": 0.027613412228796843
+        },
+        "tree": {
+          "tn": 492,
+          "fp": 1,
+          "fn": 3,
+          "tp": 11,
+          "accuracy": 0.9921104536489151,
+          "precision": 0.9166666666666666,
+          "recall": 0.7857142857142857,
+          "f1": 0.8461538461538461,
+          "balanced_accuracy": 0.8918429440741814,
+          "ap": 0.8989111620979753
+        },
+        "weighted": {
+          "tn": 484,
+          "fp": 9,
+          "fn": 2,
+          "tp": 12,
+          "accuracy": 0.9783037475345168,
+          "precision": 0.5714285714285714,
+          "recall": 0.8571428571428571,
+          "f1": 0.6857142857142857,
+          "balanced_accuracy": 0.9194436395247754,
+          "ap": 0.8366537308845001
+        }
+      }
+    },
+    "BT1_K11": {
+      "n": 509,
+      "positive": 16,
+      "target": "Nhan_Dat_ChuaDat",
+      "positive_label": "ChuaDat",
+      "features": [
+        "Diem_TB_HK1",
+        "RL"
+      ],
+      "fold_positive": [
+        3,
+        3,
+        3,
+        4,
+        3
+      ],
+      "results": {
+        "baseline": {
+          "tn": 493,
+          "fp": 0,
+          "fn": 16,
+          "tp": 0,
+          "accuracy": 0.9685658153241651,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "ap": 0.03143418467583497
+        },
+        "tree": {
+          "tn": 493,
+          "fp": 0,
+          "fn": 2,
+          "tp": 14,
+          "accuracy": 0.9960707269155207,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333333333333333,
+          "balanced_accuracy": 0.9375,
+          "ap": 0.9653532608695652
+        },
+        "weighted": {
+          "tn": 486,
+          "fp": 7,
+          "fn": 0,
+          "tp": 16,
+          "accuracy": 0.9862475442043221,
+          "precision": 0.6956521739130435,
+          "recall": 1.0,
+          "f1": 0.8205128205128205,
+          "balanced_accuracy": 0.9929006085192698,
+          "ap": 0.9610918972332015
+        }
+      }
+    },
+    "BT1_KhongRL": {
+      "n": 1016,
+      "positive": 30,
+      "target": "Nhan_Dat_ChuaDat",
+      "positive_label": "ChuaDat",
+      "features": [
+        "Diem_TB_HK1"
+      ],
+      "fold_positive": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "results": {
+        "baseline": {
+          "tn": 986,
+          "fp": 0,
+          "fn": 30,
+          "tp": 0,
+          "accuracy": 0.9704724409448819,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "ap": 0.02952755905511811
+        },
+        "tree": {
+          "tn": 984,
+          "fp": 2,
+          "fn": 5,
+          "tp": 25,
+          "accuracy": 0.9931102362204725,
+          "precision": 0.9259259259259259,
+          "recall": 0.8333333333333334,
+          "f1": 0.8771929824561403,
+          "balanced_accuracy": 0.9156524678837052,
+          "ap": 0.8954198236966701
+        },
+        "weighted": {
+          "tn": 959,
+          "fp": 27,
+          "fn": 1,
+          "tp": 29,
+          "accuracy": 0.9724409448818898,
+          "precision": 0.5178571428571429,
+          "recall": 0.9666666666666667,
+          "f1": 0.6744186046511628,
+          "balanced_accuracy": 0.9696416497633535,
+          "ap": 0.9017298027140547
+        }
+      }
+    },
+    "BT2_TotNghiep": {
+      "n": 487,
+      "positive": 16,
+      "target": "Nhan_Tot_Nghiep",
+      "positive_label": "Hong",
+      "features": [
+        "Diem_TB_HK1",
+        "Diem_KiemTra_DauVao",
+        "TyLe_ChuyenCan",
+        "So_Lan_Nop_Bai",
+        "Muc_Do_TuongTac",
+        "Diem_ThiThu_Toan",
+        "Diem_ThiThu_Van",
+        "XuHuong_Diem_ThiThu",
+        "Diem_TB_MonTuChon_DangChon",
+        "Diem_UuTien_KhuyenKhich"
+      ],
+      "fold_positive": [
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "results": {
+        "baseline": {
+          "tn": 471,
+          "fp": 0,
+          "fn": 16,
+          "tp": 0,
+          "accuracy": 0.9671457905544147,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "ap": 0.03285420944558522
+        },
+        "tree": {
+          "tn": 471,
+          "fp": 0,
+          "fn": 0,
+          "tp": 16,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "ap": 1.0
+        },
+        "weighted": {
+          "tn": 471,
+          "fp": 0,
+          "fn": 0,
+          "tp": 16,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "ap": 1.0
+        }
+      },
+      "rules": "|--- Diem_TB_MonTuChon_DangChon <= 5.45\n|   |--- class: 1\n|--- Diem_TB_MonTuChon_DangChon >  5.45\n|   |--- Diem_TB_MonTuChon_DangChon <= 7.05\n|   |   |--- class: 0\n|   |--- Diem_TB_MonTuChon_DangChon >  7.05\n|   |   |--- class: 0\n",
+      "importance": {
+        "Diem_TB_MonTuChon_DangChon": 1.0
+      }
+    },
+    "BT2_GiamBien": {
+      "n": 487,
+      "positive": 16,
+      "target": "Nhan_Tot_Nghiep",
+      "positive_label": "Hong",
+      "features": [
+        "Diem_TB_HK1",
+        "Diem_KiemTra_DauVao",
+        "TyLe_ChuyenCan",
+        "So_Lan_Nop_Bai",
+        "Muc_Do_TuongTac"
+      ],
+      "fold_positive": [
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "results": {
+        "baseline": {
+          "tn": 471,
+          "fp": 0,
+          "fn": 16,
+          "tp": 0,
+          "accuracy": 0.9671457905544147,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "ap": 0.03285420944558522
+        },
+        "tree": {
+          "tn": 470,
+          "fp": 1,
+          "fn": 1,
+          "tp": 15,
+          "accuracy": 0.9958932238193019,
+          "precision": 0.9375,
+          "recall": 0.9375,
+          "f1": 0.9375,
+          "balanced_accuracy": 0.9676884288747346,
+          "ap": 0.880959638090349
+        },
+        "weighted": {
+          "tn": 464,
+          "fp": 7,
+          "fn": 1,
+          "tp": 15,
+          "accuracy": 0.9835728952772074,
+          "precision": 0.6818181818181818,
+          "recall": 0.9375,
+          "f1": 0.7894736842105263,
+          "balanced_accuracy": 0.9613190021231423,
+          "ap": 0.939553388090349
+        }
+      }
+    },
+    "BT3_DoiMon": {
+      "n": 487,
+      "positive": 30,
+      "target": "Nhan_Doi_Mon",
+      "positive_label": "DoiMon",
+      "features": [
+        "Diem_TB_HK1",
+        "Diem_KiemTra_DauVao",
+        "TyLe_ChuyenCan",
+        "So_Lan_Nop_Bai",
+        "Muc_Do_TuongTac",
+        "Diem_TB_MonTuChon_DangChon",
+        "Diem_TB_MonTuChon_Khac",
+        "ChenhLech_Diem_MonChon",
+        "XuHuong_Diem_ThiThu",
+        "Doi_NguyenVong_XH",
+        "PhuHop_Nganh_MucTieu",
+        "ApLuc_Mon_DangChon"
+      ],
+      "fold_positive": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "results": {
+        "baseline": {
+          "tn": 457,
+          "fp": 0,
+          "fn": 30,
+          "tp": 0,
+          "accuracy": 0.9383983572895277,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "ap": 0.061601642710472276
+        },
+        "tree": {
+          "tn": 456,
+          "fp": 1,
+          "fn": 2,
+          "tp": 28,
+          "accuracy": 0.9938398357289527,
+          "precision": 0.9655172413793104,
+          "recall": 0.9333333333333333,
+          "f1": 0.9491525423728814,
+          "balanced_accuracy": 0.9655725747629468,
+          "ap": 0.9245156418119732
+        },
+        "weighted": {
+          "tn": 453,
+          "fp": 4,
+          "fn": 1,
+          "tp": 29,
+          "accuracy": 0.9897330595482546,
+          "precision": 0.8787878787878788,
+          "recall": 0.9666666666666667,
+          "f1": 0.9206349206349206,
+          "balanced_accuracy": 0.9789569657184537,
+          "ap": 0.9245156418119732
+        }
+      },
+      "rules": "|--- PhuHop_Nganh_MucTieu_Thap <= 0.50\n|   |--- ApLuc_Mon_DangChon_Cao <= 0.50\n|   |   |--- class: 0\n|   |--- ApLuc_Mon_DangChon_Cao >  0.50\n|   |   |--- class: 1\n|--- PhuHop_Nganh_MucTieu_Thap >  0.50\n|   |--- XuHuong_Diem_ThiThu_Giam <= 0.50\n|   |   |--- class: 1\n|   |--- XuHuong_Diem_ThiThu_Giam >  0.50\n|   |   |--- class: 1\n",
+      "importance": {
+        "XuHuong_Diem_ThiThu_Giam": 2.5802922103620024e-05,
+        "PhuHop_Nganh_MucTieu_Thap": 0.8850714144964191,
+        "ApLuc_Mon_DangChon_Cao": 0.11490278258147721
+      }
+    },
+    "BT3_GiamBien": {
+      "n": 487,
+      "positive": 30,
+      "target": "Nhan_Doi_Mon",
+      "positive_label": "DoiMon",
+      "features": [
+        "Diem_TB_HK1",
+        "Diem_KiemTra_DauVao",
+        "TyLe_ChuyenCan",
+        "So_Lan_Nop_Bai",
+        "Muc_Do_TuongTac"
+      ],
+      "fold_positive": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "results": {
+        "baseline": {
+          "tn": 457,
+          "fp": 0,
+          "fn": 30,
+          "tp": 0,
+          "accuracy": 0.9383983572895277,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "ap": 0.061601642710472276
+        },
+        "tree": {
+          "tn": 454,
+          "fp": 3,
+          "fn": 30,
+          "tp": 0,
+          "accuracy": 0.9322381930184805,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.49671772428884026,
+          "ap": 0.07132746269250109
+        },
+        "weighted": {
+          "tn": 201,
+          "fp": 256,
+          "fn": 12,
+          "tp": 18,
+          "accuracy": 0.44969199178644764,
+          "precision": 0.06569343065693431,
+          "recall": 0.6,
+          "f1": 0.11842105263157894,
+          "balanced_accuracy": 0.5199124726477025,
+          "ap": 0.059086790678680765
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+Validated with Python 3.13.5, pandas 2.2.3, scikit-learn 1.8.0, imbalanced-learn 0.14.1.
+- Original Excel-based experiment_smote.py: executed, 9 model results and 15 fold records exactly matched reference smote_results.json.
+- run_csv_experiments.py: executed, same exact results from all three CSVs.
+- analyze.py: completed successfully.
+- prepare_knime.py: completed, 1016/487/487 rows; included CSV copies strip Ma_HS.
+- rules.py: all assertions passed.
+- 6 KNIME node variants (1 input/1 output and 1 input/3 output): executed with a minimal local stand-in for knime.scripting.io; metric values exactly matched reference. Not tested in KNIME itself.
+- build_knime_workflows.py: XML substitution and ZIP integrity tested against an artificial unit-test fixture only. No real KNIME template was available; import is not verified. Fixture archives are not distributed.

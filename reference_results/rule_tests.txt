@@ -1,0 +1,13 @@
+T1: 5.80, DatDieuKienDiem, PASS
+T2: 5.49, DiemLiet, PASS
+T3: 4.25, Duoi5, PASS
+T4: 5.00, DatDieuKienDiem, PASS
+T5: 5.05, DatDieuKienDiem, PASS
+T6: 3.75, CaHai, PASS
+T7: None, ChuaDuDuLieu, PASS
+M1: ('XemXet', ('Hóa học', 'Tin học')), PASS
+M2: ('KhongCanhBao', None), PASS
+M3: ('RaSoatHaiMon', None), PASS
+M4: ('ThieuDiem', None), PASS
+M5: ('OnTapVaRaSoat', None), PASS
+M6: ('LoiMon', None), PASS
